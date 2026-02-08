@@ -7,19 +7,19 @@ En esta semana nos enfocamos en la validación de los atributos de calidad, la f
 A continuación se encuentran los enlaces directos a los artefactos generados durante esta iteración:
 
 ### Documentación de Calidad y Pruebas
-* **[Hoja de Trabajo: Escenarios de Calidad](LINK_AL_PDF_O_ARCHIVO)**
+* **[Hoja de Trabajo: Escenarios de Calidad](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/IQBV8FjYw8-TQ5kAVP32VQq8AZtFa1WzkOuq6Fp9peY-32U)**
     * *Descripción:* Definición de los atributos de calidad (latencia, disponibilidad, seguridad) y sus escenarios de prueba.
-* **[Estrategia de Pruebas v2.0](LINK_AL_PDF_ESTRATEGIA_V2)**
+* **[Estrategia de Pruebas v2.0](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/IQCGRTaTn9XhRYY_mIEAkqAJAfLCHjmyHHzDMRCtHSUik6I)**
     * *Descripción:* Versión actualizada incluyendo la Matriz de Criticidad, Fase de Experimentación y alcance de automatización.
 
 ### Definición Tecnológica
-* **[Definición de Frameworks, Ambientes y Herramientas](./Frameworks-y-Ambientes)**
+* **[Definición de Frameworks, Ambientes y Herramientas](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Frameworks%E2%80%90y%E2%80%90Ambientes)**
     * *Descripción:* Detalle del stack seleccionado (FastAPI, React, AWS) alineado con las estrategias de testing e internacionalización.
 
 ### Gestión del Proyecto
-* **[Backlog de Jira (Historias de Usuario)](LINK_A_TU_PROYECTO_JIRA)**
-    * *Estado:* Historias cargadas con criterios de aceptación Gherkin.
-* **[Tablero de Actividades Actualizado](LINK_A_TU_TABLERO_GITHUB_O_JIRA)**
+* **[Backlog de Jira (Historias de Usuario)](https://projecto-final-1-grupo-11-uniandes.atlassian.net/jira/software/projects/PFG1/boards/37/backlog)**
+    * *Estado:* Historias cargadas.
+* **[Tablero de Actividades Actualizado](https://github.com/users/5x5x5-cube/projects/2/views/1)**
     * *Estado:* Visualización del flujo de trabajo de la semana.
 
 ---
