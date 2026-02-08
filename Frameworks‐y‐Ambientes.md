@@ -25,7 +25,6 @@ Para el desarrollo de **TravelHub**, hemos seleccionado un conjunto de tecnolog√
 * **Datos:** Base de datos de staging replicada y anonimizada.
 
 ### 3. Herramientas Transversales
-* **Gesti√≥n de Dependencias:** `pip` (Backend), `npm/yarn` (Frontend).
 * **CI/CD:** GitHub Actions (para correr Pytest y Jest en cada PR).
 * **Monitoreo:** AWS CloudWatch.
 
