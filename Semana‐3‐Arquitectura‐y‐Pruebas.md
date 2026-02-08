@@ -26,4 +26,3 @@ A continuación se encuentran los enlaces directos a los artefactos generados du
 
 ## Evidencia de Avance
 **[Ver Video de la Semana 3](LINK_AL_VIDEO_YOUTUBE_O_DRIVE)**
-*Resumen de las decisiones tomadas y walkthrough de los artefactos.*
