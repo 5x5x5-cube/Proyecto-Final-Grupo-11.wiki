@@ -32,4 +32,4 @@ Hemos refinado nuestro plan de aseguramiento de calidad para que sea realista co
     * *Estado:* Actividades actualizadas
 
 ### Registro de Avance
-* **[Video de Avance - Semana 4](LINK)**
+* **[Video de Avance - Semana 4](https://voicethread.com/myvoice/thread/32893622)**
