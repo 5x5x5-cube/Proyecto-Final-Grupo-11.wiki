@@ -6,7 +6,7 @@ Para el desarrollo de **TravelHub**, hemos seleccionado un conjunto de tecnolog�
 
 | Componente | Framework / Tecnología | Pruebas Unitarias | Pruebas E2E / Integración | Internacionalización (i18n) | Infraestructura (Cloud) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Backend (Microservicios)** | **FastAPI** (Python) | **Pytest** | Pytest (Integration) | `fastapi-babel` / `gettext` | **AWS** (Lambda/EC2 + API Gateway) |
+| **Backend (Microservicios)** | **FastAPI** (Python) | **Pytest** | Pytest (Integration) | `fastapi-babel` / `gettext` | Cluster Kubernetes |
 | **Frontend Web** | **React** | **Jest** | **Playwright** | `react-i18next` | AWS S3 + CloudFront |
 | **Aplicación Móvil** | **React Native** | **Jest** | Detox / Appium (A futuro) | `react-i18next` | AWS Amplify / App Distribution |
 | **Pruebas de Carga** | N/A | N/A | **JMeter** | N/A | AWS (Instancias de prueba) |
