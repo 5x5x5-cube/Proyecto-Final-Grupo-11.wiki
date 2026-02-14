@@ -24,7 +24,13 @@ Para el desarrollo de **TravelHub**, hemos seleccionado un conjunto de tecnolog�
 * **Propósito:** Ejecución de pruebas automatizadas (Playwright) y pruebas de carga (JMeter).
 * **Datos:** Base de datos de staging replicada y anonimizada.
 
-### 3. Herramientas Transversales
+### 3. Ambiente de Producción
+* **Infraestructura:** Despliegue en **AWS EKS (Elastic Kubernetes Service)** utilizando un esquema de alta disponibilidad **Multi-Región** (Región A y Región B).
+* **Persistencia:** Bases de datos independientes para microservicios (PostgreSQL y Redis) con replicación para asegurar la integridad de reservas y pagos.
+* **Resiliencia:** Uso de **Load Balancers** para distribuir el tráfico de los 6 países y garantizar el cumplimiento del 99.95% de disponibilidad.
+* **Seguridad:** Cumplimiento de estándares **PCI-DSS** mediante el aislamiento de componentes y cifrado de transacciones.
+
+### 4. Herramientas Transversales
 * **CI/CD:** GitHub Actions (para correr Pytest y Jest en cada PR).
 * **Monitoreo:** AWS CloudWatch.
 
