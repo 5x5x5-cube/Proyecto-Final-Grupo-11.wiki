@@ -22,7 +22,7 @@ Sección para navegar rápidamente por los hitos de cada semana.
 | Fase | Enfoque Principal | Documentación Clave |
 | :--- | :--- | :--- |
 | **[Semana 3](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana%E2%80%903%E2%80%90Arquitectura%E2%80%90y%E2%80%90Pruebas)** | **Visión y Estrategia** | Escenarios de Calidad, Estrategia de Pruebas v2. |
-| **[Semana 4](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana%E2%80%904%E2%80%90Modelos%E2%80%90y%E2%80%90Experimentos)** | **Diseño y Validación** | Modelos, Diseño de Experimento. |
+| **[Semana 4](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana%E2%80%904)** | **Diseño y Validación** | Modelos, Diseño de Experimento. |
 | **[Frameworks](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Frameworks%E2%80%90y%E2%80%90Ambientes)** | **Tecnología** | Definición del Stack. |
 
 ---
