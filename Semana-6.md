@@ -42,4 +42,4 @@ Se presentan los avances en las interfaces de usuario para las plataformas móvi
 * **Prototipo Web (Figma):** [Enlace al Proyecto en Figma](https://www.figma.com/design/cNReTlocrtcJhZCAb1ajw5/Travel-Hub?node-id=0-1&t=3JOLx0lzirJwVCwN-1)
 * **Documento de Arquitectura Actualizado:** [Enlace al Documento de Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/IQBNzvWcnOOFQapHeGXEni7uAb_F7bnWwQ0XVcg5m7Lmxco)
 * **Tablero de Actividades:** [Enlace al Tablero Actualizado](https://github.com/users/5x5x5-cube/projects/2/views/1)
-* **Video de Evidencia Semanal:** [Enlace al Video de la Semana 6]
+* **Video de Evidencia Semanal:** [Enlace al Video de la Semana 6](https://voicethread.com/myvoice/thread/32972400)
