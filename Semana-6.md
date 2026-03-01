@@ -20,9 +20,16 @@ La prueba se realizó mediante el consumo de servicios vía HTTP con una carga d
 * **Próximos Pasos:** La siguiente fase contempla la ejecución de este mismo escenario en ambiente de nube (AWS) para validar el comportamiento en condiciones de red distribuidas.
 
 ## Análisis de Resultados y Justificación de Diseño
-Frente a los Escenarios de Atributos de Calidad (ASR), se identifican los siguientes puntos:
-* **Consistencia:** La decisión de utilizar un Distributed Lock con Redis justifica la necesidad de garantizar integridad sin penalizar excesivamente la latencia en la base de datos relacional.
-* **Escalabilidad:** El desacoplamiento entre el servicio de inventario y el de reservas permite escalar de forma independiente el motor de búsqueda y el de confirmación.
+Basado en la ejecución, se presenta la justificación técnica de las decisiones arquitectónicas frente a los ASR:
+
+### Justificación de Decisiones
+1. **Uso de Redis para Distributed Lock:** Se justifica para evitar deadlocks en la base de datos PostgreSQL. Al manejar la concurrencia en una capa de caché de alta velocidad, se protege la integridad del inventario sin saturar el pool de conexiones de la base de datos principal.
+2. **Separación de Servicios e Instancias de Datos:** El aislamiento de los servicios de Reservas e Inventarios garantiza que una alta demanda en el proceso de pago o confirmación no bloquee las consultas de disponibilidad de otros usuarios.
+
+### Puntos de Revisión
+* **Gestión de Fallos en Redis:** Se identifica la necesidad de implementar una política de reintentos (Retry Policy) en el lado del cliente para aquellos casos donde el bloqueo falle por razones de red y no por falta de disponibilidad.
+* **Monitoreo:** Es necesario revisar si el tiempo de expiración de 15 minutos en Redis debe ser dinámico o configurable, para evitar que habitaciones queden bloqueadas innecesariamente si el usuario abandona el flujo prematuramente.
+* **Transición a Nube:** Se debe evaluar el impacto de la latencia de red en AWS al distribuir estos servicios en diferentes zonas de disponibilidad, lo cual será el foco de la semana 7.
 
 ## Prototipado de Interfaces y Usabilidad
 Se presentan los avances en las interfaces de usuario para las plataformas móvil y web.
