@@ -23,7 +23,6 @@ La prueba se realizó mediante el consumo de servicios vía HTTP con una carga d
 Frente a los Escenarios de Atributos de Calidad (ASR), se identifican los siguientes puntos:
 * **Consistencia:** La decisión de utilizar un Distributed Lock con Redis justifica la necesidad de garantizar integridad sin penalizar excesivamente la latencia en la base de datos relacional.
 * **Escalabilidad:** El desacoplamiento entre el servicio de inventario y el de reservas permite escalar de forma independiente el motor de búsqueda y el de confirmación.
-* **Puntos de revisión:** Se evalúa la necesidad de ajustar los tiempos de expiración (TTL) del bloqueo en Redis para optimizar la liberación de inventario en caso de abandono de la transacción.
 
 ## Prototipado de Interfaces y Usabilidad
 Se presentan los avances en las interfaces de usuario para las plataformas móvil y web.
