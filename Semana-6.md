@@ -1,6 +1,6 @@
 # Semana 6 - Ejecución de Experimento de Arquitectura y Avance de Prototipado
 
-## Resumen de la Iteración
+## Resumen
 Durante la sexta semana, el equipo se enfocó en la ejecución local del experimento de arquitectura para validar el manejo de concurrencia y en el desarrollo de las primeras versiones de los prototipos funcionales. Se realizaron ajustes al documento de arquitectura basados en la retroalimentación previa y se documentó la evidencia técnica en el repositorio y video semanal.
 
 ## Experimento de Arquitectura: Integridad de Datos y Concurrencia
