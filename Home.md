@@ -26,6 +26,7 @@ Sección para navegar rápidamente por los hitos de cada semana.
 | **[Semana 5](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana-5)** | **Refinamiento de Experimento** | Modelos, Diseño de Experimento. |
 | **[Semana 6](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana-6)** | **Avance ejecución Experimento y Prototipos** | Ejecución de experimento, prototipo web y móvil, ajustes arquitectura. | 
 | **[Semana 7](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana-7)** | **Finalización de Prototipado, Resultados de Experimentación y Planificación de Sprints** | Ejecución de experimento, prototipo web y móvil, planificación. | 
+| **[Semana 8](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Semana-8)** | **Entregas finales Ciclo I** | Arquitectura, prototipos, plan de trabajo. |
 | **[Frameworks](https://github.com/5x5x5-cube/Proyecto-Final-Grupo-11/wiki/Frameworks%E2%80%90y%E2%80%90Ambientes)** | **Tecnología** | Definición del Stack. |
 
 ---
