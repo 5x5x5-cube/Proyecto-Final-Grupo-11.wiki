@@ -1,4 +1,4 @@
-# Inicio Sprint 3
+# Avance Sprint 3
 
 ## Estrategia de versionamiento
 
@@ -10,19 +10,19 @@
 
 ### Burndown Chart
 
-<img width="929" height="404" alt="image" src="https://github.com/user-attachments/assets/87ef035e-ffc5-4ac6-899e-6ac1842fdd08" />
+<img width="1590" height="690" alt="burndown_sprint3_semana2" src="https://github.com/user-attachments/assets/b55a02a0-a4be-4b2d-8b6b-dc283d1205a8" />
 
 ---
 
 ### Velocity Time Chart
 
-<img width="647" height="344" alt="image" src="https://github.com/user-attachments/assets/dbe51774-e639-4229-ab41-28c70dbcf089" />
+<img width="1594" height="846" alt="velocity_sprint3_semana2" src="https://github.com/user-attachments/assets/1d4b5b7b-b1e2-4330-9534-03ea6742c5a2" />
 
 ---
 
 ### Business Value Chart
 
-<img width="692" height="343" alt="image" src="https://github.com/user-attachments/assets/5e668aab-6a09-4b07-be2e-504359596a65" />
+<img width="2371" height="1174" alt="business_value_chart_semana6" src="https://github.com/user-attachments/assets/e3abc92e-f3ed-40df-9e51-0f530e2f2bc3" />
 
 ---
 
