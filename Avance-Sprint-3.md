@@ -22,7 +22,7 @@
 
 ### Business Value Chart
 
-<img width="2371" height="1174" alt="business_value_chart_semana6" src="https://github.com/user-attachments/assets/e3abc92e-f3ed-40df-9e51-0f530e2f2bc3" />
+<img width="862" height="427" alt="image" src="https://github.com/user-attachments/assets/235dffeb-2b39-4710-ae61-5abdd25e8ab4" />
 
 ---
 
