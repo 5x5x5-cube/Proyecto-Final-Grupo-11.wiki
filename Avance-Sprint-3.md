@@ -16,13 +16,13 @@
 
 ### Burndown Chart
 
-<img width="1595" height="692" alt="image" src="https://github.com/user-attachments/assets/3595949b-5af3-403e-88b1-725cee8100c0" />
+<img width="1075" height="472" alt="image" src="https://github.com/user-attachments/assets/027b6348-4db5-4105-8ce5-b187448e9e9d" />
 
 ---
 
 ### Velocity Time Chart
 
-<img width="1594" height="846" alt="velocity_sprint3_semana2" src="https://github.com/user-attachments/assets/1d4b5b7b-b1e2-4330-9534-03ea6742c5a2" />
+<img width="862" height="460" alt="image" src="https://github.com/user-attachments/assets/08596a7a-a770-4dd5-9bb6-fcd275910815" />
 
 ---
 
