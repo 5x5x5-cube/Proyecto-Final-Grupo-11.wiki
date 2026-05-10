@@ -6,6 +6,12 @@
 
 ---
 
+## Documento de pruebas
+
+[Ver documento de pruebas - Avance Sprint 3](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/IQDsEW5gmMwsQ4gWTKkoe_PHARnm1NbfxVfHqJgTU2xrHyo)
+
+---
+
 ## Charts
 
 ### Burndown Chart
@@ -28,4 +34,4 @@
 
 ## Tabla fuente
 
-[Ver tabla de asignación de Business Value en Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/ae_pena_uniandes_edu_co/IQBl0yHZSamkRYdiUWaCqs8DAbVYP-V12feLzcZHI2Cs7b8)
+[Ver tabla de asignación de Business Value en Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/ae_pena_uniandes_edu_co/IQBKROcSfxa-T6tzswOE___CAZoNkfOIYJyZA5VzVCVUlag)
