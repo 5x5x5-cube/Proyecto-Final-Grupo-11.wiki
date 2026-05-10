@@ -10,7 +10,7 @@
 
 ### Burndown Chart
 
-<img width="1590" height="690" alt="burndown_sprint3_semana2" src="https://github.com/user-attachments/assets/b55a02a0-a4be-4b2d-8b6b-dc283d1205a8" />
+<img width="1595" height="692" alt="image" src="https://github.com/user-attachments/assets/3595949b-5af3-403e-88b1-725cee8100c0" />
 
 ---
 
